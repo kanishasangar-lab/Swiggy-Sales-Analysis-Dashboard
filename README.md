@@ -45,7 +45,9 @@ This project presents an interactive Swiggy Sales Analysis Dashboard developed u
 - `images/` – Dashboard screenshot.
 
 ## Dashboard Preview
-[Swiggy Sales Dashboard](https://github.com/kanishasangar-lab/Swiggy-Sales-Analysis-Dashboard/blob/main/images/swiggy_dashboard.png)
+
+![Swiggy Sales Dashboard](images/swiggy_dashboard.png)
+
 ## Conclusion
 This project demonstrates the use of Excel for analysing sales data, tracking business performance and presenting insights through an interactive dashboard.
 ---
